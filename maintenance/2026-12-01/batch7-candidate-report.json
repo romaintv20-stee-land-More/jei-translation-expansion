@@ -1,0 +1,111 @@
+{
+  "status": "candidate only, technical validation passed; runtime and linguistic QA pending",
+  "targets": {
+    "1.19.2": {
+      "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": {
+        "locales": {
+          "bs_ba": 582,
+          "cy_gb": 615,
+          "ga_ie": 616,
+          "so_so": 620,
+          "sq_al": 619,
+          "sr_sp": 49,
+          "ta_in": 639
+        },
+        "new_entries": 3740,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "30bb2796a1286dc887cd12dc4186d7dc89200663dd5dbf31063267239eaf9fcf",
+        "zip_integrity": true
+      }
+    },
+    "1.20.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": {
+        "locales": {
+          "bs_ba": 582,
+          "cy_gb": 615,
+          "ga_ie": 616,
+          "so_so": 620,
+          "sq_al": 619,
+          "sr_sp": 49,
+          "ta_in": 639
+        },
+        "new_entries": 3740,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "53f1230a657409d05f0f952d15aa5adbf78760929a3d32db1bfbd2689abb94d7",
+        "zip_integrity": true
+      }
+    },
+    "1.21.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": {
+        "locales": {
+          "bs_ba": 559,
+          "cy_gb": 588,
+          "ga_ie": 589,
+          "so_so": 594,
+          "sq_al": 591,
+          "sr_sp": 49,
+          "ta_in": 611
+        },
+        "new_entries": 3581,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "b2990cc6103cd04a58859f0a90ab4fc77891abb9c19d3d755e8ec445f1b2c8fe",
+        "zip_integrity": true
+      },
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": {
+        "locales": {
+          "bs_ba": 559,
+          "cy_gb": 588,
+          "ga_ie": 589,
+          "so_so": 594,
+          "sq_al": 591,
+          "sr_sp": 49,
+          "ta_in": 611
+        },
+        "new_entries": 3581,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "eaf4db98d187ab1dccc4ed3b75f6398575b9ae0e44a07f6dcf63acac4240bd49",
+        "zip_integrity": true
+      }
+    },
+    "26.1.2": {
+      "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": {
+        "locales": {
+          "bs_ba": 575,
+          "cy_gb": 609,
+          "ga_ie": 610,
+          "so_so": 614,
+          "sq_al": 613,
+          "sr_sp": 49,
+          "ta_in": 632
+        },
+        "new_entries": 3702,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "f68a1aa9e530bde7e819fb171a1c5ba0187841ed88012ed2012c32b56817d0b9",
+        "zip_integrity": true
+      }
+    },
+    "26.3": {
+      "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": {
+        "locales": {
+          "bs_ba": 577,
+          "cy_gb": 611,
+          "ga_ie": 612,
+          "so_so": 617,
+          "sq_al": 615,
+          "sr_sp": 49,
+          "ta_in": 634
+        },
+        "new_entries": 3715,
+        "non_language_resources_unchanged": true,
+        "runtime_tested": false,
+        "sha256": "aae7f1b1301c299ec7c816e6fc2cddef07992072be73daeb3411da3753468790",
+        "zip_integrity": true
+      }
+    }
+  }
+}
