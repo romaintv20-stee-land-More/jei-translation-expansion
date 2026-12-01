@@ -1,0 +1,13 @@
+{
+  "gui.jei.category.campfire": "Kuhanje na logorskoj vatri",
+  "gui.jei.category.craftingTable": "Izrada",
+  "gui.jei.category.smoking_fuel": "Gorivo za dimljenje",
+  "gui.jei.category.tagInformation": "Oznake: %s",
+  "gui.jei.category.tagInformation.block": "Oznake blokova",
+  "gui.jei.category.tagInformation.fluid": "Oznake tečnosti",
+  "gui.jei.category.tagInformation.item": "Oznake predmeta",
+  "jei.config.client.input.recipeSlotCyclingEnabled": "Izmjena sastojaka u receptu",
+  "jei.config.client.recipeCategorySorting": "Sortiranje kategorija recepata",
+  "key.category.jei.cheat.mode": "JEI (Način varanja)",
+  "key.category.jei.dev.tools": "JEI (Razvojni alati)"
+}

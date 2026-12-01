@@ -1,0 +1,91 @@
+{
+  "stage": "release candidate validation in progress",
+  "targets": {
+    "1.19.2": {
+      "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": {
+        "changes": 25,
+        "locales": {
+          "bs_ba": 10,
+          "so_so": 1,
+          "sr_sp": 14
+        },
+        "path": "jei-release-qa\\1.19.2\\jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar",
+        "runtime_tested": false,
+        "sha256": "98cf3e16ea4077629bc2befaf6b6fb1447902fa53442adbb849d1d35b3906362"
+      }
+    },
+    "1.20.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": {
+        "changes": 25,
+        "locales": {
+          "bs_ba": 10,
+          "so_so": 1,
+          "sr_sp": 14
+        },
+        "path": "jei-release-qa\\1.20.1\\jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar",
+        "runtime_tested": false,
+        "sha256": "928ad6bdc5111e6e8a3cc293ed16c19e8d85356897aa3c33122bc75c6e7e5d7f"
+      }
+    },
+    "1.21.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": {
+        "changes": 25,
+        "locales": {
+          "bs_ba": 10,
+          "so_so": 1,
+          "sr_sp": 14
+        },
+        "path": "jei-release-qa\\1.21.1\\jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar",
+        "runtime_tested": false,
+        "sha256": "953aac1a72a8c422cbfc42d1c9353a3995b8b3e795e1e7ceddab2becfc6f46a9"
+      },
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": {
+        "changes": 25,
+        "locales": {
+          "bs_ba": 10,
+          "so_so": 1,
+          "sr_sp": 14
+        },
+        "path": "jei-release-qa\\1.21.1\\jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar",
+        "runtime_tested": false,
+        "sha256": "7190a5607e630b4fcfd3b20202401395feb646f959600978828f22392b9d4321"
+      }
+    },
+    "26.1.2": {
+      "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": {
+        "changes": 30,
+        "locales": {
+          "bs_ba": 11,
+          "so_so": 1,
+          "sr_sp": 18
+        },
+        "path": "jei-release-qa\\26.1.2\\jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar",
+        "runtime_tested": false,
+        "sha256": "f139f76876afb152d05ee000e064cacd05e80cce21922898cb7fa393b7026baf"
+      }
+    },
+    "26.3": {
+      "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": {
+        "changes": 30,
+        "locales": {
+          "bs_ba": 11,
+          "so_so": 1,
+          "sr_sp": 18
+        },
+        "path": "jei-release-qa\\26.3\\jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar",
+        "runtime_tested": true,
+        "sha256": "6761420e8e2931cc608c43050e04bbc3f25999ffe93643c3b1af8f163e17acb2",
+        "client_startup_passed": true,
+        "world_load_passed": true,
+        "recipe_ui_passed": true,
+        "bosnian_crafting_label": "Izrada",
+        "bosnian_search": "hrasta; results reduced to 2 pages",
+        "publication_ready": false,
+        "release_blockers": [
+          "Incomplete language coverage, particularly Serbian",
+          "Stable version metadata and final artifact verification pending"
+        ]
+      }
+    }
+  }
+}

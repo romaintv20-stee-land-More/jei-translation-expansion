@@ -1,0 +1,16 @@
+{
+  "gui.jei.category.blasting": "Топљење у високој пећи",
+  "gui.jei.category.campfire": "Кување на логорској ватри",
+  "gui.jei.category.compostable": "Компостирање",
+  "gui.jei.category.compostable.chance": "Шанса: %s%%",
+  "gui.jei.category.fuel.smeltCount": "Топи %s предмета",
+  "gui.jei.category.fuel.smeltCount.single": "Топи 1 предмет",
+  "gui.jei.category.grindstone.experience": "Од %s до %s XP",
+  "gui.jei.category.itemInformation": "Информације",
+  "gui.jei.category.recipe.crashed": "Дошло је до грешке у рецепту. Погледајте дневник клијента за детаље.",
+  "gui.jei.category.smoking": "Димљење",
+  "gui.jei.category.stoneCutter": "Сечење камена",
+  "gui.jei.category.tagInformation.block": "Ознаке блокова",
+  "gui.jei.category.tagInformation.fluid": "Ознаке течности",
+  "gui.jei.category.tagInformation.item": "Ознаке предмета"
+}
