@@ -1,0 +1,29 @@
+{
+  "minecraft": "26.3",
+  "upstream": "31.24.0.132",
+  "candidate": "jei-translation-expansion-1.0.1-mc26.3-neoforge.jar",
+  "sha256": "f569bbec7a7db725bd94c507308ee9bb281abcd779be700336edf04d1a11d086",
+  "locales": 89,
+  "entries": 53273,
+  "identical_to_english": 22375,
+  "official_overlap": 0,
+  "obsolete_keys": 0,
+  "previous_candidate_resources_unchanged": true,
+  "stable_artifact_runtime_tested": true,
+  "publication_ready": true,
+  "client_startup_passed": true,
+  "world_load_passed": true,
+  "recipe_ui_passed": true,
+  "serbian_search_passed": true,
+  "release_stage": "release",
+  "tested_loader": "NeoForge 26.3.0.118",
+  "tested_java": 25,
+  "tested_mezzconfig": "0.6.10",
+  "curseforge_project_id": 1694865,
+  "curseforge_status": "submitted; uploading",
+  "known_limitations": [
+    "22,375 entries identical to English (including shared terms)",
+    "Linguistic review incomplete",
+    "Only NeoForge 26.3 tested"
+  ]
+}
