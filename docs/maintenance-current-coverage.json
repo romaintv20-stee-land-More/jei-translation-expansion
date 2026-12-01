@@ -1,0 +1,2719 @@
+{
+  "note": "Equal English strings include legitimate labels, identifiers and untranslated fallbacks; uncovered keys include the intentionally omitted descriptions for upstream-provided locales. This is a structural audit, not a linguistic review.",
+  "targets": {
+    "1.19.2": {
+      "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": {
+        "sha256": "ea8892ef98fa7a60b66b96fc104e239c6fb41a803834d605c4bc133bb720d9eb",
+        "locales": 85,
+        "addon_entries": 51019,
+        "equal_english": 28517,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 655,
+            "equal_english": 640,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 584,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 655,
+            "equal_english": 638,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 513,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 655,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 583,
+            "equal_english": 15,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 655,
+            "equal_english": 36,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 516,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 580,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 655,
+            "equal_english": 638,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 517,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 655,
+            "equal_english": 39,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 655,
+            "equal_english": 42,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 655,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 581,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 419,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 510,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 655,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 582,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 655,
+            "equal_english": 213,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 655,
+            "equal_english": 26,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 518,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 655,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 498,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 655,
+            "equal_english": 31,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 392,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 377,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 398,
+            "equal_english": 398,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 495,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 614,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 655,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 655,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 586,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 479,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 397,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 655,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 19,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 655,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 388,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 544,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 397,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 510,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 377,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      }
+    },
+    "1.20.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": {
+        "sha256": "ceabe55f3e7192a82949c64f07b9141b36d1413418b004976e6a6b4741454f49",
+        "locales": 89,
+        "addon_entries": 53639,
+        "equal_english": 31137,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 655,
+            "equal_english": 640,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 584,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 655,
+            "equal_english": 638,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 513,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 655,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 583,
+            "equal_english": 15,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 655,
+            "equal_english": 36,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 516,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 580,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 655,
+            "equal_english": 638,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 517,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 655,
+            "equal_english": 39,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 655,
+            "equal_english": 42,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 655,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 581,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 419,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 510,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 655,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 582,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 655,
+            "equal_english": 213,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 655,
+            "equal_english": 26,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 518,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 655,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 498,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 655,
+            "equal_english": 31,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 392,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 377,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 398,
+            "equal_english": 398,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 495,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "lo_la": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 614,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 655,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "nah": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 655,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 586,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 479,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 397,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 655,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 19,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "ry_ua": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "sah_sah": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 655,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 655,
+            "equal_english": 639,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 388,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 655,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 544,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 397,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 510,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 655,
+            "equal_english": 655,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 377,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      }
+    },
+    "1.21.1": {
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": {
+        "sha256": "56825331d066301c172dc5b7f8979a34f24d7145ea932197691fbd92c59a75bc",
+        "locales": 89,
+        "addon_entries": 51630,
+        "equal_english": 29815,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 627,
+            "equal_english": 612,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 572,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 627,
+            "equal_english": 610,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 505,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 627,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 571,
+            "equal_english": 15,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 627,
+            "equal_english": 34,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 509,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 568,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 627,
+            "equal_english": 610,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 510,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 627,
+            "equal_english": 38,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 627,
+            "equal_english": 41,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 627,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 569,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 391,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 503,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 627,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 570,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 627,
+            "equal_english": 209,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 627,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 511,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 627,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 492,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 627,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 386,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 370,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 392,
+            "equal_english": 391,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 488,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lo_la": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 589,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 627,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 627,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "nah": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 627,
+            "equal_english": 16,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 574,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 473,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 391,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 627,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 12,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "ry_ua": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sah_sah": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 627,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 627,
+            "equal_english": 28,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 383,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 627,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 536,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 391,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 503,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 370,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      },
+      "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": {
+        "sha256": "1bce616eb502c2630e50bdfeee5aacb6afcc71ef22e92580e302508f846a391a",
+        "locales": 89,
+        "addon_entries": 51630,
+        "equal_english": 29815,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 627,
+            "equal_english": 612,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 572,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 627,
+            "equal_english": 610,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 505,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 627,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 571,
+            "equal_english": 15,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 627,
+            "equal_english": 34,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 509,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 568,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 627,
+            "equal_english": 610,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 510,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 627,
+            "equal_english": 38,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 627,
+            "equal_english": 41,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 627,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 569,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 391,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 503,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 627,
+            "equal_english": 21,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 570,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 627,
+            "equal_english": 209,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 627,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 511,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 627,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 492,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 627,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 386,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 370,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 392,
+            "equal_english": 391,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 488,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lo_la": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 589,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 627,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 627,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "nah": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 627,
+            "equal_english": 16,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 574,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 473,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 391,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 627,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 12,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "ry_ua": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sah_sah": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 627,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 627,
+            "equal_english": 28,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 627,
+            "equal_english": 611,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 383,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 627,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 536,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 391,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 503,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 627,
+            "equal_english": 627,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 370,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      }
+    },
+    "26.1.2": {
+      "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": {
+        "sha256": "1b69e2f9bfe261c42eb3b575cb31a45822c64c4461afb3724f6904cf8a0ff03c",
+        "locales": 89,
+        "addon_entries": 53077,
+        "equal_english": 30819,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 648,
+            "equal_english": 634,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 580,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 648,
+            "equal_english": 632,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 510,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 648,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 579,
+            "equal_english": 16,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 648,
+            "equal_english": 36,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 513,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 576,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 648,
+            "equal_english": 632,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 514,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 648,
+            "equal_english": 39,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 648,
+            "equal_english": 42,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 648,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 577,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 389,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 507,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 648,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 578,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 648,
+            "equal_english": 209,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 648,
+            "equal_english": 27,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 515,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 648,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 497,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 648,
+            "equal_english": 31,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 385,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 388,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 390,
+            "equal_english": 390,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 492,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "lo_la": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 608,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 648,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 648,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "nah": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 648,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 582,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 471,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 389,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 648,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 12,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "ry_ua": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "sah_sah": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 648,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 648,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 648,
+            "equal_english": 633,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 381,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 648,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 541,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 389,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 507,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 648,
+            "equal_english": 648,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 383,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      }
+    },
+    "26.3": {
+      "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": {
+        "sha256": "05925e1801d3735c8552cdc2c92b47eeb153fa8f81523ee55aae1f1c3a0d0c4d",
+        "locales": 89,
+        "addon_entries": 53273,
+        "equal_english": 30910,
+        "uncovered": 0,
+        "details": {
+          "af_za": {
+            "addon_entries": 650,
+            "equal_english": 636,
+            "uncovered": 0
+          },
+          "ar_sa": {
+            "addon_entries": 582,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ast_es": {
+            "addon_entries": 650,
+            "equal_english": 634,
+            "uncovered": 0
+          },
+          "az_az": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "ba_ru": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "bar": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "be_by": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "bg_bg": {
+            "addon_entries": 512,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "br_fr": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "bs_ba": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "ca_es": {
+            "addon_entries": 650,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "cs_cz": {
+            "addon_entries": 581,
+            "equal_english": 16,
+            "uncovered": 0
+          },
+          "cy_gb": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "da_dk": {
+            "addon_entries": 650,
+            "equal_english": 35,
+            "uncovered": 0
+          },
+          "de_de": {
+            "addon_entries": 515,
+            "equal_english": 6,
+            "uncovered": 0
+          },
+          "el_gr": {
+            "addon_entries": 578,
+            "equal_english": 13,
+            "uncovered": 0
+          },
+          "eo_uy": {
+            "addon_entries": 650,
+            "equal_english": 634,
+            "uncovered": 0
+          },
+          "es_es": {
+            "addon_entries": 516,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "et_ee": {
+            "addon_entries": 650,
+            "equal_english": 39,
+            "uncovered": 0
+          },
+          "eu_es": {
+            "addon_entries": 650,
+            "equal_english": 42,
+            "uncovered": 0
+          },
+          "fa_ir": {
+            "addon_entries": 650,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "fi_fi": {
+            "addon_entries": 579,
+            "equal_english": 19,
+            "uncovered": 0
+          },
+          "fil_ph": {
+            "addon_entries": 393,
+            "equal_english": 18,
+            "uncovered": 0
+          },
+          "fo_fo": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "fr_fr": {
+            "addon_entries": 509,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "fur_it": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "fy_nl": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "ga_ie": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "gd_gb": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "gl_es": {
+            "addon_entries": 650,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "haw_us": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "he_il": {
+            "addon_entries": 580,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "hi_in": {
+            "addon_entries": 650,
+            "equal_english": 208,
+            "uncovered": 0
+          },
+          "hr_hr": {
+            "addon_entries": 650,
+            "equal_english": 27,
+            "uncovered": 0
+          },
+          "hu_hu": {
+            "addon_entries": 517,
+            "equal_english": 11,
+            "uncovered": 0
+          },
+          "hy_am": {
+            "addon_entries": 650,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "id_id": {
+            "addon_entries": 499,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "ig_ng": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "is_is": {
+            "addon_entries": 650,
+            "equal_english": 31,
+            "uncovered": 0
+          },
+          "it_it": {
+            "addon_entries": 389,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "ja_jp": {
+            "addon_entries": 392,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ka_ge": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "kk_kz": {
+            "addon_entries": 394,
+            "equal_english": 394,
+            "uncovered": 0
+          },
+          "kn_in": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "ko_kr": {
+            "addon_entries": 494,
+            "equal_english": 3,
+            "uncovered": 0
+          },
+          "ksh": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "kw_gb": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "la_la": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "lb_lu": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "li_li": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "lmo": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "lo_la": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "lt_lt": {
+            "addon_entries": 610,
+            "equal_english": 22,
+            "uncovered": 0
+          },
+          "lv_lv": {
+            "addon_entries": 650,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "mk_mk": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "mn_mn": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "ms_my": {
+            "addon_entries": 650,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "mt_mt": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "nah": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "nds_de": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "nl_nl": {
+            "addon_entries": 650,
+            "equal_english": 17,
+            "uncovered": 0
+          },
+          "no_no": {
+            "addon_entries": 584,
+            "equal_english": 20,
+            "uncovered": 0
+          },
+          "oc_fr": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "ovd": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "pl_pl": {
+            "addon_entries": 473,
+            "equal_english": 9,
+            "uncovered": 0
+          },
+          "pt_br": {
+            "addon_entries": 393,
+            "equal_english": 4,
+            "uncovered": 0
+          },
+          "ro_ro": {
+            "addon_entries": 650,
+            "equal_english": 25,
+            "uncovered": 0
+          },
+          "ru_ru": {
+            "addon_entries": 16,
+            "equal_english": 0,
+            "uncovered": 0
+          },
+          "ry_ua": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "sah_sah": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "se_no": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "sk_sk": {
+            "addon_entries": 650,
+            "equal_english": 24,
+            "uncovered": 0
+          },
+          "sl_si": {
+            "addon_entries": 650,
+            "equal_english": 29,
+            "uncovered": 0
+          },
+          "so_so": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "sq_al": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "sr_sp": {
+            "addon_entries": 650,
+            "equal_english": 635,
+            "uncovered": 0
+          },
+          "sv_se": {
+            "addon_entries": 385,
+            "equal_english": 10,
+            "uncovered": 0
+          },
+          "szl": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "ta_in": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "th_th": {
+            "addon_entries": 650,
+            "equal_english": 23,
+            "uncovered": 0
+          },
+          "tl_ph": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "tr_tr": {
+            "addon_entries": 543,
+            "equal_english": 5,
+            "uncovered": 0
+          },
+          "tt_ru": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "uk_ua": {
+            "addon_entries": 393,
+            "equal_english": 8,
+            "uncovered": 0
+          },
+          "vec_it": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "vi_vn": {
+            "addon_entries": 509,
+            "equal_english": 7,
+            "uncovered": 0
+          },
+          "yi_de": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "yo_ng": {
+            "addon_entries": 650,
+            "equal_english": 650,
+            "uncovered": 0
+          },
+          "zh_cn": {
+            "addon_entries": 387,
+            "equal_english": 3,
+            "uncovered": 0
+          }
+        }
+      }
+    }
+  }
+}
