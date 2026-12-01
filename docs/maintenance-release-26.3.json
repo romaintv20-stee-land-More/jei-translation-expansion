@@ -20,10 +20,11 @@
   "tested_java": 25,
   "tested_mezzconfig": "0.6.10",
   "curseforge_project_id": 1694865,
-  "curseforge_status": "submitted; uploading",
+  "curseforge_status": "approved",
   "known_limitations": [
     "22,375 entries identical to English (including shared terms)",
     "Linguistic review incomplete",
     "Only NeoForge 26.3 tested"
-  ]
+  ],
+  "last_check": "2026-12-02"
 }
