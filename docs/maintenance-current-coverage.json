@@ -3,10 +3,10 @@
   "targets": {
     "1.19.2": {
       "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": {
-        "sha256": "e251c99ae8e627dcf93d3312c8e5ecba724135897d58a13cdbf50e3f23824023",
+        "sha256": "002088f966a8fc3d0ddd9b261dda2918e29d9505c9d653bc328b0739fdacf6f9",
         "locales": 85,
         "addon_entries": 51019,
-        "equal_english": 23775,
+        "equal_english": 20082,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -56,7 +56,7 @@
           },
           "bs_ba": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 73,
             "uncovered": 0
           },
           "ca_es": {
@@ -71,7 +71,7 @@
           },
           "cy_gb": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 24,
             "uncovered": 0
           },
           "da_dk": {
@@ -146,7 +146,7 @@
           },
           "ga_ie": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 23,
             "uncovered": 0
           },
           "gd_gb": {
@@ -356,17 +356,17 @@
           },
           "so_so": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 35,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 637,
             "uncovered": 0
           },
           "sv_se": {
@@ -381,7 +381,7 @@
           },
           "ta_in": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
@@ -439,10 +439,10 @@
     },
     "1.20.1": {
       "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": {
-        "sha256": "215d1dd2fec9ded32e7e8e63869025dc26ed246b2bc2910bcf81d71475826173",
+        "sha256": "a8469b3939700df58383f5c14adf2dd6b253620a602f032245a87e07336ba7a8",
         "locales": 89,
         "addon_entries": 53639,
-        "equal_english": 26395,
+        "equal_english": 22702,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -492,7 +492,7 @@
           },
           "bs_ba": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 73,
             "uncovered": 0
           },
           "ca_es": {
@@ -507,7 +507,7 @@
           },
           "cy_gb": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 24,
             "uncovered": 0
           },
           "da_dk": {
@@ -582,7 +582,7 @@
           },
           "ga_ie": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 23,
             "uncovered": 0
           },
           "gd_gb": {
@@ -812,17 +812,17 @@
           },
           "so_so": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 35,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 655,
-            "equal_english": 639,
+            "equal_english": 637,
             "uncovered": 0
           },
           "sv_se": {
@@ -837,7 +837,7 @@
           },
           "ta_in": {
             "addon_entries": 655,
-            "equal_english": 655,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
@@ -895,10 +895,10 @@
     },
     "1.21.1": {
       "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": {
-        "sha256": "3e9b39f4d4acc448ce2e3097bca7e2a389b18e863e965c907cd9be886e56a8b3",
+        "sha256": "d2b80d1950bc4486079cf921b7103717f4c7d65ea488f2f2172d817bd34409ca",
         "locales": 89,
         "addon_entries": 51630,
-        "equal_english": 25270,
+        "equal_english": 21736,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -948,7 +948,7 @@
           },
           "bs_ba": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 68,
             "uncovered": 0
           },
           "ca_es": {
@@ -963,7 +963,7 @@
           },
           "cy_gb": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 23,
             "uncovered": 0
           },
           "da_dk": {
@@ -1038,7 +1038,7 @@
           },
           "ga_ie": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 22,
             "uncovered": 0
           },
           "gd_gb": {
@@ -1268,17 +1268,17 @@
           },
           "so_so": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 33,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 609,
             "uncovered": 0
           },
           "sv_se": {
@@ -1293,7 +1293,7 @@
           },
           "ta_in": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
@@ -1349,10 +1349,10 @@
         }
       },
       "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": {
-        "sha256": "e5cefabbb51a07848b5d81f555d7109ef49fe46c9f21956107bcc6460e72f366",
+        "sha256": "de3cffec8d315d640248489657a3c0a73c9860e80f4264ef9c51504f8dffcad7",
         "locales": 89,
         "addon_entries": 51630,
-        "equal_english": 25270,
+        "equal_english": 21736,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -1402,7 +1402,7 @@
           },
           "bs_ba": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 68,
             "uncovered": 0
           },
           "ca_es": {
@@ -1417,7 +1417,7 @@
           },
           "cy_gb": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 23,
             "uncovered": 0
           },
           "da_dk": {
@@ -1492,7 +1492,7 @@
           },
           "ga_ie": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 22,
             "uncovered": 0
           },
           "gd_gb": {
@@ -1722,17 +1722,17 @@
           },
           "so_so": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 33,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 627,
-            "equal_english": 611,
+            "equal_english": 609,
             "uncovered": 0
           },
           "sv_se": {
@@ -1747,7 +1747,7 @@
           },
           "ta_in": {
             "addon_entries": 627,
-            "equal_english": 627,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
@@ -1805,10 +1805,10 @@
     },
     "26.1.2": {
       "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": {
-        "sha256": "025a4e760d3838ab00d28ecd83e87b7f56bb43355d482d8003ca8c6e55842358",
+        "sha256": "859f6c2029768c9e80c2066042998c9282588d74463766b2c9d4f6333a73db28",
         "locales": 89,
         "addon_entries": 53077,
-        "equal_english": 26127,
+        "equal_english": 22472,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -1858,7 +1858,7 @@
           },
           "bs_ba": {
             "addon_entries": 648,
-            "equal_english": 648,
+            "equal_english": 73,
             "uncovered": 0
           },
           "ca_es": {
@@ -1873,7 +1873,7 @@
           },
           "cy_gb": {
             "addon_entries": 648,
-            "equal_english": 633,
+            "equal_english": 24,
             "uncovered": 0
           },
           "da_dk": {
@@ -1948,7 +1948,7 @@
           },
           "ga_ie": {
             "addon_entries": 648,
-            "equal_english": 633,
+            "equal_english": 23,
             "uncovered": 0
           },
           "gd_gb": {
@@ -2178,17 +2178,17 @@
           },
           "so_so": {
             "addon_entries": 648,
-            "equal_english": 648,
+            "equal_english": 34,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 648,
-            "equal_english": 633,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 648,
-            "equal_english": 633,
+            "equal_english": 631,
             "uncovered": 0
           },
           "sv_se": {
@@ -2203,7 +2203,7 @@
           },
           "ta_in": {
             "addon_entries": 648,
-            "equal_english": 648,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
@@ -2261,10 +2261,10 @@
     },
     "26.3": {
       "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": {
-        "sha256": "17e20c34d3ed20f3ede25d9e8e187e787639e9ad2b0f474bd084f3b8bdb2b568",
+        "sha256": "78f02a1c1c874ee3051061d6684e98361d26773e0f0a4e3e00ebe1023ab88f1c",
         "locales": 89,
         "addon_entries": 53273,
-        "equal_english": 26199,
+        "equal_english": 22531,
         "uncovered": 0,
         "details": {
           "af_za": {
@@ -2314,7 +2314,7 @@
           },
           "bs_ba": {
             "addon_entries": 650,
-            "equal_english": 650,
+            "equal_english": 73,
             "uncovered": 0
           },
           "ca_es": {
@@ -2329,7 +2329,7 @@
           },
           "cy_gb": {
             "addon_entries": 650,
-            "equal_english": 635,
+            "equal_english": 24,
             "uncovered": 0
           },
           "da_dk": {
@@ -2404,7 +2404,7 @@
           },
           "ga_ie": {
             "addon_entries": 650,
-            "equal_english": 635,
+            "equal_english": 23,
             "uncovered": 0
           },
           "gd_gb": {
@@ -2634,17 +2634,17 @@
           },
           "so_so": {
             "addon_entries": 650,
-            "equal_english": 650,
+            "equal_english": 33,
             "uncovered": 0
           },
           "sq_al": {
             "addon_entries": 650,
-            "equal_english": 635,
+            "equal_english": 20,
             "uncovered": 0
           },
           "sr_sp": {
             "addon_entries": 650,
-            "equal_english": 635,
+            "equal_english": 633,
             "uncovered": 0
           },
           "sv_se": {
@@ -2659,7 +2659,7 @@
           },
           "ta_in": {
             "addon_entries": 650,
-            "equal_english": 650,
+            "equal_english": 16,
             "uncovered": 0
           },
           "th_th": {
