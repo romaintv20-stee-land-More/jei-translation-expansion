@@ -1,0 +1,21 @@
+{
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "Предварительный просмотр закладок рецептов",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Выберите, когда в закладках рецептов будут появляться предварительный просмотр рецептов и дополнительная информация.Параметр Shift использует настроенную клавишу сведений о закладке.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Всегда видимый",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, не удерживая клавишу.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Отключено",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Скрыть предварительный просмотр рецептов в закладках рецептов.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "Видно с помощью Shift",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, удерживая клавишу сведений о закладке (по умолчанию Shift).",
+  "jei.config.client.bookmarkList.buttonNavigationVisibility": "Видимость навигации",
+  "jei.config.client.bookmarkList.buttonNavigationVisibility.description": "Видимость кнопок верхней страницы.Используйте AUTO_HIDE, чтобы показывать его только при наличии нескольких страниц.",
+  "jei.config.client.ingredientList.buttonNavigationVisibility": "Видимость навигации",
+  "jei.config.client.ingredientList.buttonNavigationVisibility.description": "Видимость кнопок верхней страницы.Используйте AUTO_HIDE, чтобы показывать его только при наличии нескольких страниц.",
+  "jei.config.client.quickMenu": "Быстрое меню JEI",
+  "jei.config.debug.debug.crashingTestItemsEnabled": "Включить элементы краш-теста",
+  "jei.config.debug.debug.crashingTestItemsEnabled.description": "Добавляет в JEI ингредиенты, которые намеренно приводят к сбою, чтобы помочь отладить JEI.",
+  "jei.message.missing.recipes.from.server": "В JEI отсутствуют рецепты.Установите JEI на сервер, чтобы синхронизировать рецепты с клиентом.",
+  "jei.tooltip.config.open.full": "Нажмите еще раз, чтобы открыть экран конфигурации.",
+  "jei.tooltip.config.open.full.direct": "Нажмите, чтобы открыть экран конфигурации.",
+  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрой настройки JEI."
+}

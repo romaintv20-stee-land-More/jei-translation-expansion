@@ -1,0 +1,756 @@
+{
+  "added": {
+    "jei.config.client.bookmarkList.bookmarkPreviewMode": "Recipe Bookmark Previews",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Choose when recipe previews and extra details appear on recipe bookmarks. The Shift option uses the configured bookmark details key.",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Always Visible",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Show recipe previews and extra details without holding a key.",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Disabled",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Hide recipe previews on recipe bookmarks.",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "Visible with Shift",
+    "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Show recipe previews and extra details while holding the bookmark details key (Shift by default).",
+    "jei.config.client.ingredientList.compactInventoryEffects": "Compact Inventory Effects When Needed",
+    "jei.config.client.ingredientList.compactInventoryEffects.description": "Use compact status effect icons when the full bars would overlap JEI. Disable to let JEI move around the full bars instead.",
+    "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": "Let Minecraft choose the status effect bar size.",
+    "jei.config.client.ingredientList.compactInventoryEffects.value.true.description": "Compact status effects only when they overlap JEI.",
+    "jei.config.client.ingredientList.hideIngredientsWhenNotSearching": "Hide Ingredients When Not Searching",
+    "jei.config.client.ingredientList.hideIngredientsWhenNotSearching.description": "Hide ingredients when the search is empty.",
+    "jei.config.client.ingredientList.hideIngredientsWhenNotSearching.value.false.description": "Always show ingredients.",
+    "jei.config.client.ingredientList.hideIngredientsWhenNotSearching.value.true.description": "Hide ingredients when not searching.",
+    "jei.config.client.input.keyBindings": "Key Bindings",
+    "jei.config.client.input.keyBindings.description": "Keyboard and mouse shortcuts for JEI actions.",
+    "jei.config.client.input.mouse": "Mouse",
+    "jei.config.client.input.mouse.description": "Options for dragging and resizing with the mouse.",
+    "jei.config.client.input.scrolling": "Scrolling",
+    "jei.config.client.input.scrolling.description": "Options for mouse-wheel scrolling.",
+    "jei.config.client.lists.drawBackground.background": "Background",
+    "jei.config.client.lists.drawBackground.background.description": "Show the lists with the standard panel background.",
+    "jei.config.client.lists.drawBackground.border_only": "Border Only",
+    "jei.config.client.lists.drawBackground.border_only.description": "Show a border around the lists with a transparent interior.",
+    "jei.config.client.lists.drawBackground.grid": "Background with Grid",
+    "jei.config.client.lists.drawBackground.grid.description": "Show a panel background with a grid of ingredient slots.",
+    "jei.config.client.lists.drawBackground.none": "None",
+    "jei.config.client.lists.drawBackground.none.description": "Show the lists without borders or backgrounds.",
+    "jei.config.client.lists.shrinkToFit": "Shrink to Fit",
+    "jei.config.client.lists.shrinkToFit.description": "Reduce the height of the ingredient and bookmark lists when fewer rows are needed to show all ingredients.",
+    "jei.config.client.quickMenu": "JEI Quick Menu",
+    "jei.config.client.recipes.appearance": "Appearance",
+    "jei.config.client.recipes.appearance.description": "Options for recipe screen size and ingredient animations.",
+    "jei.config.client.recipes.maxRecipeGuiColumns": "Maximum Recipe Columns",
+    "jei.config.client.recipes.maxRecipeGuiColumns.description": "Limit how many columns of recipes can appear when the recipe screen is wide enough. Drag its edges or corners to make room for more columns.",
+    "jei.config.client.recipes.navigationMode": "Recipe Navigation Mode",
+    "jei.config.client.recipes.navigationMode.description": "Choose how to move through recipes within a category. Categories always use pages.",
+    "jei.config.client.recipes.navigationMode.paged": "Paged",
+    "jei.config.client.recipes.navigationMode.paged.description": "Use page buttons to move through recipes.",
+    "jei.config.client.recipes.navigationMode.scrolling": "Scrolling",
+    "jei.config.client.recipes.navigationMode.scrolling.description": "Use the mouse wheel or scroll bar to move through recipes within the selected category.",
+    "jei.config.client.recipes.showListBadges": "Show List Badges",
+    "jei.config.client.recipes.showListBadges.description": "Show a badge on recipe slots that accept a list of alternative ingredients.",
+    "jei.config.client.recipes.showTagBadges": "Show Tag Badges",
+    "jei.config.client.recipes.showTagBadges.description": "Show a badge on recipe slots that accept ingredients from a tag.",
+    "jei.config.client.search.completion": "Completion",
+    "jei.config.client.search.completion.description": "Options for suggestions shown while typing in the search bar.",
+    "jei.config.client.search.matching": "Matching",
+    "jei.config.client.search.matching.description": "Choose which ingredient details and alternate names are searched.",
+    "jei.config.server": "JEI Server Config",
+    "jei.config.server.permissions": "Server Cheat Permissions",
+    "jei.config.server.permissions.description": "Choose who can use JEI cheat mode on this server.",
+    "jei.config.server.permissions.enableCheatModeForCreative": "Allow Cheat Mode in Creative Mode",
+    "jei.config.server.permissions.enableCheatModeForCreative.description": "Allow players in Creative Mode to use JEI cheat mode.",
+    "jei.config.server.permissions.enableCheatModeForGive": "Allow Cheat Mode with Give Permission",
+    "jei.config.server.permissions.enableCheatModeForGive.description": "Allow players who can use the /give command to use JEI cheat mode.",
+    "jei.config.server.permissions.enableCheatModeForOp": "Allow Cheat Mode for Operators",
+    "jei.config.server.permissions.enableCheatModeForOp.description": "Allow players with operator status (/op) to use JEI cheat mode.",
+    "jei.key.command": "Command",
+    "jei.key.command.short": "Cmd",
+    "jei.key.command.tiny": "Cmd",
+    "jei.tooltip.config.open.full": "Click again to open the config screen.",
+    "jei.tooltip.config.open.full.direct": "Click to open the config screen.",
+    "jei.tooltip.config.open.quick": "Click for the JEI Quick Config Menu.",
+    "jei.tooltip.ingredient.list.hidden.when.not.searching": "Search to show ingredients.",
+    "jei.tooltip.ingredient.list.show.always.hotkey": "%s: Always show ingredients.",
+    "key.jei.cheatItemStackToInventory": "Cheat One Stack to Inventory",
+    "key.jei.cheatItemStackToInventory.context": "hovering over an ingredient with cheat mode available",
+    "key.jei.cheatItemStackToInventory.description": "Give one full stack of the hovered ingredient directly to your inventory, including ingredients in recipes.",
+    "key.jei.cheatOneItemToInventory": "Cheat One Item to Inventory",
+    "key.jei.cheatOneItemToInventory.context": "hovering over an ingredient with cheat mode available",
+    "key.jei.cheatOneItemToInventory.description": "Give one copy of the hovered ingredient directly to your inventory, including ingredients in recipes.",
+    "key.jei.maxTransferRecipeGui": "Craft Hovered Recipe (Many)",
+    "key.jei.maxTransferRecipeGui.context": "hovering over a recipe in JEI",
+    "key.jei.maxTransferRecipeGui.description": "Transfer as many of the hovered recipe as possible.",
+    "key.jei.toggleHideIngredientsWhenNotSearching": "Toggle Hide Ingredients When Not Searching",
+    "key.jei.toggleHideIngredientsWhenNotSearching.context": "hovering over the JEI config button",
+    "key.jei.toggleHideIngredientsWhenNotSearching.description": "Toggle hiding the ingredient list when the search is empty.",
+    "key.jei.transferRecipeGui": "Craft Hovered Recipe (One)",
+    "key.jei.transferRecipeGui.context": "hovering over a recipe in JEI",
+    "key.jei.transferRecipeGui.description": "Transfer the hovered recipe once when recipe transfer is available."
+  },
+  "baseline": "0aed0ce0d09b56923469d1074100f02ed0a45b13",
+  "branch": "26.3",
+  "candidate": {
+    "bytes": 921399,
+    "file": "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar",
+    "sha256": "707830fcd15fef019ae41bec3b6bc2048d472b6e7d440e774804708108f4e9ff"
+  },
+  "changed": {
+    "jei.config.client.ingredientList.overlaysEnabled.description": [
+      "Show or hide the ingredient and bookmark overlays for the current session. This value is not saved to the configuration file.",
+      "Show or hide the ingredient and bookmark overlays. This preference is saved across game launches."
+    ],
+    "jei.config.client.lists": [
+      "Interface & Lists",
+      "Lists"
+    ],
+    "jei.config.client.lists.description": [
+      "Options for JEI's interface, ingredient list, and bookmark list.",
+      "Options shared by the ingredient and bookmark lists."
+    ],
+    "jei.config.client.lists.drawBackground": [
+      "Show Background",
+      "Background Style"
+    ],
+    "jei.config.client.lists.drawBackground.description": [
+      "Show a background behind the ingredient and bookmark lists.",
+      "Choose the background behind the ingredient, bookmark, and lookup history lists."
+    ],
+    "jei.config.client.lists.navigationVisibility": [
+      "List Navigation",
+      "Navigation Visibility"
+    ],
+    "jei.config.client.lists.navigationVisibility.auto_hide.description": [
+      "Show navigation controls only when a list overflows.",
+      "Show navigation controls and recipe scrollbars only when their contents overflow."
+    ],
+    "jei.config.client.lists.navigationVisibility.description": [
+      "Choose when navigation controls are shown for both lists.",
+      "Choose when navigation controls are shown for the ingredient and bookmark lists. Also sets the default for recipe scrollbars."
+    ],
+    "jei.config.client.lists.navigationVisibility.disabled.description": [
+      "Hide navigation controls for both lists.",
+      "Hide navigation controls and recipe scrollbars."
+    ],
+    "jei.config.client.lists.navigationVisibility.enabled.description": [
+      "Always show navigation controls for both lists.",
+      "Always show navigation controls and recipe scrollbars."
+    ],
+    "jei.config.client.lookupHistory": [
+      "Lookup History",
+      "History"
+    ],
+    "jei.config.client.lookups": [
+      "Lookups & History",
+      "Lookups"
+    ],
+    "jei.tooltip.bookmarks.tooltips.transfer.max.usage": [
+      "[Press \"%s\" to craft many]",
+      "[%s to craft many]"
+    ],
+    "jei.tooltip.bookmarks.tooltips.transfer.usage": [
+      "[Press \"%s\" to craft one]",
+      "[%s to craft one]"
+    ]
+  },
+  "english_count": 651,
+  "english_keys_excluding_comments": 650,
+  "head": "41e5fdf9bf981eb531389b9efdf9927a791ae5e0",
+  "locale_blobs_changed": [
+    "Common/src/main/resources/assets/jei/lang/en_us.json",
+    "Common/src/main/resources/assets/jei/lang/ru_ru.json",
+    "Common/src/main/resources/assets/jei/lang/zh_cn.json"
+  ],
+  "locale_stats": {
+    "af_za": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ar_sa": {
+      "addon_keys": 582,
+      "english_fallback": 97,
+      "official": 68,
+      "reused": 485
+    },
+    "ast_es": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "az_az": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ba_ru": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "bar": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "be_by": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "bg_bg": {
+      "addon_keys": 512,
+      "english_fallback": 97,
+      "official": 138,
+      "reused": 415
+    },
+    "br_fr": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "bs_ba": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ca_es": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "cs_cz": {
+      "addon_keys": 581,
+      "english_fallback": 97,
+      "official": 69,
+      "reused": 484
+    },
+    "cy_gb": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "da_dk": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "de_de": {
+      "addon_keys": 515,
+      "english_fallback": 97,
+      "official": 135,
+      "reused": 418
+    },
+    "el_gr": {
+      "addon_keys": 578,
+      "english_fallback": 97,
+      "official": 72,
+      "reused": 481
+    },
+    "eo_uy": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "es_es": {
+      "addon_keys": 516,
+      "english_fallback": 97,
+      "official": 134,
+      "reused": 419
+    },
+    "et_ee": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "eu_es": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "fa_ir": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "fi_fi": {
+      "addon_keys": 579,
+      "english_fallback": 97,
+      "official": 71,
+      "reused": 482
+    },
+    "fil_ph": {
+      "addon_keys": 393,
+      "english_fallback": 93,
+      "official": 257,
+      "reused": 300
+    },
+    "fo_fo": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "fr_fr": {
+      "addon_keys": 509,
+      "english_fallback": 97,
+      "official": 141,
+      "reused": 412
+    },
+    "fur_it": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "fy_nl": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ga_ie": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "gd_gb": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "gl_es": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "haw_us": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "he_il": {
+      "addon_keys": 580,
+      "english_fallback": 97,
+      "official": 70,
+      "reused": 483
+    },
+    "hi_in": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "hr_hr": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "hu_hu": {
+      "addon_keys": 517,
+      "english_fallback": 97,
+      "official": 133,
+      "reused": 420
+    },
+    "hy_am": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "id_id": {
+      "addon_keys": 499,
+      "english_fallback": 95,
+      "official": 151,
+      "reused": 404
+    },
+    "ig_ng": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "is_is": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "it_it": {
+      "addon_keys": 389,
+      "english_fallback": 93,
+      "official": 261,
+      "reused": 296
+    },
+    "ja_jp": {
+      "addon_keys": 392,
+      "english_fallback": 93,
+      "official": 258,
+      "reused": 299
+    },
+    "ka_ge": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "kk_kz": {
+      "addon_keys": 394,
+      "english_fallback": 93,
+      "official": 256,
+      "reused": 301
+    },
+    "kn_in": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ko_kr": {
+      "addon_keys": 494,
+      "english_fallback": 95,
+      "official": 156,
+      "reused": 399
+    },
+    "ksh": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "kw_gb": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "la_la": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "lb_lu": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "li_li": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "lmo": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "lo_la": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "lt_lt": {
+      "addon_keys": 610,
+      "english_fallback": 97,
+      "official": 40,
+      "reused": 513
+    },
+    "lv_lv": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "mk_mk": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "mn_mn": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ms_my": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "mt_mt": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "nah": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "nds_de": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "nl_nl": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "no_no": {
+      "addon_keys": 584,
+      "english_fallback": 97,
+      "official": 66,
+      "reused": 487
+    },
+    "oc_fr": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ovd": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "pl_pl": {
+      "addon_keys": 473,
+      "english_fallback": 95,
+      "official": 177,
+      "reused": 378
+    },
+    "pt_br": {
+      "addon_keys": 393,
+      "english_fallback": 93,
+      "official": 257,
+      "reused": 300
+    },
+    "ro_ro": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ru_ru": {
+      "addon_keys": 16,
+      "english_fallback": 16,
+      "official": 634,
+      "reused": 0
+    },
+    "ry_ua": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sah_sah": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "se_no": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sk_sk": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sl_si": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "so_so": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sq_al": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sr_sp": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "sv_se": {
+      "addon_keys": 385,
+      "english_fallback": 93,
+      "official": 265,
+      "reused": 292
+    },
+    "szl": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "ta_in": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "th_th": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "tl_ph": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "tr_tr": {
+      "addon_keys": 543,
+      "english_fallback": 97,
+      "official": 107,
+      "reused": 446
+    },
+    "tt_ru": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "uk_ua": {
+      "addon_keys": 393,
+      "english_fallback": 93,
+      "official": 257,
+      "reused": 300
+    },
+    "vec_it": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "vi_vn": {
+      "addon_keys": 509,
+      "english_fallback": 97,
+      "official": 141,
+      "reused": 412
+    },
+    "yi_de": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "yo_ng": {
+      "addon_keys": 650,
+      "english_fallback": 97,
+      "official": 0,
+      "reused": 553
+    },
+    "zh_cn": {
+      "addon_keys": 387,
+      "english_fallback": 91,
+      "official": 263,
+      "reused": 296
+    }
+  },
+  "name": "jei",
+  "official_blobs": {
+    "Common/src/main/resources/assets/jei/lang/ar_sa.json": "45d06148b76e6f8fd77640dce6dda50d9e07869c",
+    "Common/src/main/resources/assets/jei/lang/bg_bg.json": "4460ed8984bc36a1f540c4d89a96233456b51b97",
+    "Common/src/main/resources/assets/jei/lang/cs_cz.json": "e4137ba72524cc73b080faedb3451891fca868e3",
+    "Common/src/main/resources/assets/jei/lang/de_de.json": "b73e025786bb250d2af19384b5a852057f56e643",
+    "Common/src/main/resources/assets/jei/lang/el_gr.json": "4695e8ce45d1dea40db4302db404bec9daf6d29b",
+    "Common/src/main/resources/assets/jei/lang/en_us.json": "3e2edf32dbff789011ab7b716f3644a85d841bc5",
+    "Common/src/main/resources/assets/jei/lang/es_ar.json": "042249e7c33e1bb00bcf4eba837ee614ab6071b3",
+    "Common/src/main/resources/assets/jei/lang/es_es.json": "57ead572786f02b99b231ae584047d9a9254f9ab",
+    "Common/src/main/resources/assets/jei/lang/fi_fi.json": "0db5e0888f109ba2deac7518c8c5e21835bed956",
+    "Common/src/main/resources/assets/jei/lang/fil_ph.json": "ba8210441cff12230e9f605d3a5c36d25cc3f747",
+    "Common/src/main/resources/assets/jei/lang/fr_fr.json": "b44d28d7acea61b5919158cdb81819f741b997b7",
+    "Common/src/main/resources/assets/jei/lang/he_il.json": "35d8891c9efd3e990b2b818658cacadbc8fb95ce",
+    "Common/src/main/resources/assets/jei/lang/hu_hu.json": "7d76faff6880d982687a6db8330432fdc11305c1",
+    "Common/src/main/resources/assets/jei/lang/id_id.json": "71c089a1a34eaddcd0ea5416f17c2f4cdd03dae8",
+    "Common/src/main/resources/assets/jei/lang/it_it.json": "181c7d7666707723bf0477070c691473000d812c",
+    "Common/src/main/resources/assets/jei/lang/ja_jp.json": "4932ae6eb09a6c752030dda1cbf07e627e2d90df",
+    "Common/src/main/resources/assets/jei/lang/kk_kz.json": "462628a50e20036b31fee9e78e760a9d2b372384",
+    "Common/src/main/resources/assets/jei/lang/ko_kr.json": "25774e64043d89d7cab4f2173e28eb2bb038a4ec",
+    "Common/src/main/resources/assets/jei/lang/lt_lt.json": "d5cc211a90cfda192e653567cb4ba95359aff573",
+    "Common/src/main/resources/assets/jei/lang/lzh.json": "610ee01100188112c9212779321763f3c667fcad",
+    "Common/src/main/resources/assets/jei/lang/no_no.json": "a640379605c2906f530992d9bee13d147c6fcec8",
+    "Common/src/main/resources/assets/jei/lang/pl_pl.json": "615f3d834a4daa9a28dff014afc377a8f06c85c8",
+    "Common/src/main/resources/assets/jei/lang/pt_br.json": "2bc112c9d08086eff4d994b1b69685db3e442ea5",
+    "Common/src/main/resources/assets/jei/lang/pt_pt.json": "e28c5682fe8ced20a469456a2bb1b3eca2c7dd33",
+    "Common/src/main/resources/assets/jei/lang/ru_ru.json": "e887cd4cf0bb71d5e7a2c84443b995d8fd8d7335",
+    "Common/src/main/resources/assets/jei/lang/sv_se.json": "e83ce40a4a1f40af530e77b8077a5871a9305d62",
+    "Common/src/main/resources/assets/jei/lang/tr_tr.json": "e1adbff0e03257e18f0a1c197498f2d574c701cf",
+    "Common/src/main/resources/assets/jei/lang/uk_ua.json": "0fa5a6a979b7dadd27c2c77f875b6275af02a934",
+    "Common/src/main/resources/assets/jei/lang/vi_vn.json": "9b4f473677ff9b25c551c2f0cb77e1eeeb5ae675",
+    "Common/src/main/resources/assets/jei/lang/zh_cn.json": "0089464d2651f5b7e1bcea9a583fda64c3b908c9",
+    "Common/src/main/resources/assets/jei/lang/zh_tw.json": "74f9d9daea0b1c2db0e08c181397aa5a2f65fa30",
+    "Debug/src/main/resources/assets/jei/lang/en_us.json": "995a28ac007026311951f7da201b11f5db602c6f",
+    "Debug/src/main/resources/assets/jei/lang/es_ar.json": "6dcbfce9b794325aaec8db4195e3ff1f4587d37d"
+  },
+  "official_locale_count": 33,
+  "removed": {
+    "jei.config.client.advanced.lowMemorySlowSearchEnabled": "Use Less Memory for Search",
+    "jei.config.client.advanced.lowMemorySlowSearchEnabled.description": "Use less memory for ingredient search. Searching will be slower.",
+    "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.false.description": "Use normal search speed and memory.",
+    "jei.config.client.advanced.lowMemorySlowSearchEnabled.value.true.description": "Use less memory and search more slowly.",
+    "jei.config.client.lists.darkModeEnabled": "Dark Mode",
+    "jei.config.client.lists.darkModeEnabled.description": "Use JEI's bundled dark interface theme. The selection is saved with Minecraft's resource packs and reloads immediately.",
+    "jei.config.client.lists.darkModeEnabled.value.false.description": "Use JEI's default interface theme.",
+    "jei.config.client.lists.darkModeEnabled.value.true.description": "Use JEI's dark theme.",
+    "jei.config.client.lists.drawBackground.value.false.description": "Hide the backgrounds behind both lists.",
+    "jei.config.client.lists.drawBackground.value.true.description": "Draw backgrounds behind both lists.",
+    "jei.configuration.server.enableCheatModeForCreative": "Allow Cheat Mode in Creative Mode",
+    "jei.configuration.server.enableCheatModeForCreative.tooltip": "Allow players in Creative Mode to use JEI cheat mode.",
+    "jei.configuration.server.enableCheatModeForGive": "Allow Cheat Mode with Give Permission",
+    "jei.configuration.server.enableCheatModeForGive.tooltip": "Allow players who can use the /give command to use JEI cheat mode.",
+    "jei.configuration.server.enableCheatModeForOp": "Allow Cheat Mode for Operators",
+    "jei.configuration.server.enableCheatModeForOp.tooltip": "Allow players with operator status (/op) to use JEI cheat mode.",
+    "jei.resourcePack.darkMode": "JEI: Dark Mode"
+  },
+  "repository": "mezz/JustEnoughItems",
+  "runtime_tested": false,
+  "selected": 90,
+  "translation_review_required": true
+}

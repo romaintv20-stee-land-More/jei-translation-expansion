@@ -1,0 +1,18 @@
+{
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "Предварительный просмотр закладок рецептов",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Выберите, когда в закладках рецептов будут появляться предварительный просмотр рецептов и дополнительная информация.Параметр Shift использует настроенную клавишу сведений о закладке.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Всегда видимый",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, не удерживая клавишу.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Отключено",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Скрыть предварительный просмотр рецептов в закладках рецептов.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "Видно с помощью Shift",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Покажите предварительный просмотр рецептов и дополнительную информацию, удерживая клавишу сведений о закладке (по умолчанию Shift).",
+  "jei.config.client.quickMenu": "Быстрое меню JEI",
+  "jei.config.client.recipes.showListBadges": "Показать значки списка",
+  "jei.config.client.recipes.showListBadges.description": "Покажите значок на слотах рецептов, в которых разрешен список альтернативных ингредиентов.",
+  "jei.config.client.recipes.showTagBadges": "Показать значки тегов",
+  "jei.config.client.recipes.showTagBadges.description": "Покажите значок на слотах рецептов, которые принимают ингредиенты из тега.",
+  "jei.tooltip.config.open.full": "Нажмите еще раз, чтобы открыть экран конфигурации.",
+  "jei.tooltip.config.open.full.direct": "Нажмите, чтобы открыть экран конфигурации.",
+  "jei.tooltip.config.open.quick": "Нажмите, чтобы открыть меню быстрой настройки JEI."
+}

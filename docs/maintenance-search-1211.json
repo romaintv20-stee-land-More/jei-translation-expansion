@@ -1,0 +1,10 @@
+{
+  "bytes": 898659,
+  "compiled_search_classes": 4,
+  "name": "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar",
+  "publication_ready": false,
+  "reason": "Translations incomplete; actual NeoForge upstream locale parity and game test pending",
+  "runtime_tested": false,
+  "sha256": "a0d527ec5d21473986b3c79a17e8dfc31e144bfb080c28f87d5877481da3d9d3",
+  "upstream": "19.76.1.484"
+}

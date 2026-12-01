@@ -1,0 +1,97 @@
+[
+  {
+    "candidate_sha256": "fc266a207cd852b2336bc60766f2d228ce388aa3e48abcc52630806f0896adc9",
+    "loader": "forge",
+    "minecraft": "1.19.2",
+    "new_english_count": 655,
+    "note": "Exact released upstream language data, no official override.",
+    "publication_ready": false,
+    "runtime_tested": false,
+    "selected": 86,
+    "source_jar_sha256": "c76624e47b3f3a08675097b0073a444512297643eabfc846499f28b7cd3e6044",
+    "stats": {
+      "english_fallback": 50430,
+      "official": 4656,
+      "reused_cross_version": 294,
+      "reused_same_target": 295
+    },
+    "upstream_file_id": 9827133,
+    "upstream_version": "11.81.0.1103"
+  },
+  {
+    "candidate_sha256": "3b328e5e69c460727cc224842bee146562d4ce42ed6e75b517b06334ba0d4639",
+    "loader": "forge",
+    "minecraft": "1.20.1",
+    "new_english_count": 655,
+    "note": "Exact released upstream language data, no official override.",
+    "publication_ready": false,
+    "runtime_tested": false,
+    "selected": 90,
+    "source_jar_sha256": "3c2da92f9642ed07ca8423fe8e2f99ae7ff7eecf5119e8d2b0ea77f1fd3a7cc1",
+    "stats": {
+      "english_fallback": 53050,
+      "official": 4656,
+      "reused_cross_version": 294,
+      "reused_same_target": 295
+    },
+    "upstream_file_id": 9882487,
+    "upstream_version": "15.75.0.244"
+  },
+  {
+    "candidate_sha256": "9a8041e693c39f020a5a7a22dc87f9639746e5efea615587f682f3a18138cb73",
+    "loader": "neoforge",
+    "minecraft": "1.21.1",
+    "new_english_count": 627,
+    "note": "Exact released upstream language data, no official override. 1.21.1 official comparison currently Forge, NeoForge parity must be verified before release.",
+    "publication_ready": false,
+    "runtime_tested": false,
+    "selected": 90,
+    "source_jar_sha256": "b0a437b3cfb547ea1fc19d652b915c28b99d31a2c1f36a57c0d4e27468a900b6",
+    "stats": {
+      "english_fallback": 51058,
+      "official": 4173,
+      "reused_cross_version": 76,
+      "reused_same_target": 496
+    },
+    "upstream_file_id": 9882337,
+    "upstream_version": "19.76.1.484"
+  },
+  {
+    "candidate_sha256": "714b1f41961c0e7f2f24af13c1aff26ce0b2ab61c6a3d5e9168cc4713aabd810",
+    "loader": "neoforge",
+    "minecraft": "26.1.2",
+    "new_english_count": 648,
+    "note": "Exact released upstream language data, no official override.",
+    "publication_ready": false,
+    "runtime_tested": false,
+    "selected": 90,
+    "source_jar_sha256": "cabbd6dfbb9b45d2be04edcf1116e140ed4b3c088fc9204d0c7a85c47f79ae89",
+    "stats": {
+      "english_fallback": 52512,
+      "official": 4595,
+      "reused_cross_version": 102,
+      "reused_same_target": 463
+    },
+    "upstream_file_id": 9751901,
+    "upstream_version": "29.54.0.123"
+  },
+  {
+    "candidate_sha256": "2af115f4873d1a8b6dffe4985a6f72e8951356139443fbb7afc83fe6bdc2af78",
+    "loader": "neoforge",
+    "minecraft": "26.3",
+    "new_english_count": 650,
+    "note": "Exact released upstream language data, no official override.",
+    "publication_ready": false,
+    "runtime_tested": false,
+    "selected": 90,
+    "source_jar_sha256": "3cdfd40342ab8e8128f8d940b5eeb5464a36b2d0f3e9596445a2488cd32ca1e9",
+    "stats": {
+      "english_fallback": 52708,
+      "official": 4577,
+      "reused_cross_version": 102,
+      "reused_same_target": 463
+    },
+    "upstream_file_id": 9885462,
+    "upstream_version": "31.24.0.132"
+  }
+]
