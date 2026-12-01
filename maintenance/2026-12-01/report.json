@@ -3,10 +3,13 @@
   "targets": {
     "1.19.2": {
       "jars": {
-        "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": "ea8892ef98fa7a60b66b96fc104e239c6fb41a803834d605c4bc133bb720d9eb"
+        "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": "e251c99ae8e627dcf93d3312c8e5ecba724135897d58a13cdbf50e3f23824023"
       },
       "locales": {
+        "af_za": 613,
         "ar_sa": 577,
+        "az_az": 617,
+        "be_by": 623,
         "bg_bg": 503,
         "ca_es": 617,
         "cs_cz": 565,
@@ -30,10 +33,16 @@
         "is_is": 608,
         "it_it": 387,
         "ja_jp": 373,
+        "ka_ge": 610,
+        "kk_kz": 386,
+        "kn_in": 641,
         "ko_kr": 492,
         "lt_lt": 588,
         "lv_lv": 616,
+        "mk_mk": 620,
+        "mn_mn": 30,
         "ms_my": 619,
+        "mt_mt": 602,
         "nl_nl": 621,
         "no_no": 559,
         "pl_pl": 470,
@@ -49,14 +58,17 @@
         "vi_vn": 496,
         "zh_cn": 374
       },
-      "translated_entries": 21913
+      "translated_entries": 26655
     },
     "1.20.1": {
       "jars": {
-        "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": "ceabe55f3e7192a82949c64f07b9141b36d1413418b004976e6a6b4741454f49"
+        "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": "215d1dd2fec9ded32e7e8e63869025dc26ed246b2bc2910bcf81d71475826173"
       },
       "locales": {
+        "af_za": 613,
         "ar_sa": 577,
+        "az_az": 617,
+        "be_by": 623,
         "bg_bg": 503,
         "ca_es": 617,
         "cs_cz": 565,
@@ -80,10 +92,16 @@
         "is_is": 608,
         "it_it": 387,
         "ja_jp": 373,
+        "ka_ge": 610,
+        "kk_kz": 386,
+        "kn_in": 641,
         "ko_kr": 492,
         "lt_lt": 588,
         "lv_lv": 616,
+        "mk_mk": 620,
+        "mn_mn": 30,
         "ms_my": 619,
+        "mt_mt": 602,
         "nl_nl": 621,
         "no_no": 559,
         "pl_pl": 470,
@@ -99,15 +117,18 @@
         "vi_vn": 496,
         "zh_cn": 374
       },
-      "translated_entries": 21913
+      "translated_entries": 26655
     },
     "1.21.1": {
       "jars": {
-        "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": "56825331d066301c172dc5b7f8979a34f24d7145ea932197691fbd92c59a75bc",
-        "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": "1bce616eb502c2630e50bdfeee5aacb6afcc71ef22e92580e302508f846a391a"
+        "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": "3e9b39f4d4acc448ce2e3097bca7e2a389b18e863e965c907cd9be886e56a8b3",
+        "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": "e5cefabbb51a07848b5d81f555d7109ef49fe46c9f21956107bcc6460e72f366"
       },
       "locales": {
+        "af_za": 587,
         "ar_sa": 565,
+        "az_az": 589,
+        "be_by": 595,
         "bg_bg": 495,
         "ca_es": 591,
         "cs_cz": 553,
@@ -131,10 +152,16 @@
         "is_is": 582,
         "it_it": 381,
         "ja_jp": 366,
+        "ka_ge": 582,
+        "kk_kz": 379,
+        "kn_in": 613,
         "ko_kr": 485,
         "lt_lt": 563,
         "lv_lv": 588,
+        "mk_mk": 593,
+        "mn_mn": 30,
         "ms_my": 591,
+        "mt_mt": 577,
         "nl_nl": 595,
         "no_no": 547,
         "pl_pl": 463,
@@ -150,14 +177,17 @@
         "vi_vn": 489,
         "zh_cn": 367
       },
-      "translated_entries": 21243
+      "translated_entries": 25788
     },
     "26.1.2": {
       "jars": {
-        "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": "1b69e2f9bfe261c42eb3b575cb31a45822c64c4461afb3724f6904cf8a0ff03c"
+        "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": "025a4e760d3838ab00d28ecd83e87b7f56bb43355d482d8003ca8c6e55842358"
       },
       "locales": {
+        "af_za": 607,
         "ar_sa": 573,
+        "az_az": 611,
+        "be_by": 617,
         "bg_bg": 500,
         "ca_es": 611,
         "cs_cz": 560,
@@ -181,10 +211,16 @@
         "is_is": 602,
         "it_it": 380,
         "ja_jp": 366,
+        "ka_ge": 604,
+        "kk_kz": 378,
+        "kn_in": 634,
         "ko_kr": 489,
         "lt_lt": 582,
         "lv_lv": 610,
+        "mk_mk": 614,
+        "mn_mn": 30,
         "ms_my": 613,
+        "mt_mt": 597,
         "nl_nl": 615,
         "no_no": 555,
         "pl_pl": 462,
@@ -200,14 +236,17 @@
         "vi_vn": 493,
         "zh_cn": 367
       },
-      "translated_entries": 21693
+      "translated_entries": 26385
     },
     "26.3": {
       "jars": {
-        "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": "05925e1801d3735c8552cdc2c92b47eeb153fa8f81523ee55aae1f1c3a0d0c4d"
+        "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": "17e20c34d3ed20f3ede25d9e8e187e787639e9ad2b0f474bd084f3b8bdb2b568"
       },
       "locales": {
+        "af_za": 609,
         "ar_sa": 575,
+        "az_az": 613,
+        "be_by": 619,
         "bg_bg": 502,
         "ca_es": 613,
         "cs_cz": 562,
@@ -231,10 +270,16 @@
         "is_is": 604,
         "it_it": 384,
         "ja_jp": 370,
+        "ka_ge": 606,
+        "kk_kz": 382,
+        "kn_in": 636,
         "ko_kr": 491,
         "lt_lt": 584,
         "lv_lv": 612,
+        "mk_mk": 616,
+        "mn_mn": 30,
         "ms_my": 615,
+        "mt_mt": 600,
         "nl_nl": 618,
         "no_no": 557,
         "pl_pl": 464,
@@ -250,7 +295,7 @@
         "vi_vn": 495,
         "zh_cn": 371
       },
-      "translated_entries": 21798
+      "translated_entries": 26509
     }
   },
   "translation_method": "machine-assisted, technical-token and placeholder validation; linguistic QA pending"
