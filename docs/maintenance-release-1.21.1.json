@@ -1,0 +1,39 @@
+{
+  "jei-translation-expansion-1.0.1-mc1.21.1-neoforge-search.jar": {
+    "minecraft": "1.21.1",
+    "upstream": "19.76.1.484",
+    "sha256": "305c2db9ff7c19174962de30901943cba226d9514483fddba97fa15e8732b707",
+    "locales": 89,
+    "entries": 51630,
+    "identical_to_english": 21587,
+    "official_overlap": 0,
+    "obsolete_keys": 0,
+    "search_classes": 4,
+    "runtime_tested": true,
+    "publication_ready": true,
+    "client_startup_passed": true,
+    "language_search_passed": true,
+    "language_switch_fr_fr_passed": true,
+    "world_creation_passed": true,
+    "recipe_ui_passed": true,
+    "french_search_passed": true,
+    "release_stage": "release",
+    "tested_loader": "NeoForge 21.1.248",
+    "tested_java": 21,
+    "curseforge_status": "not submitted",
+    "last_check": "2026-12-02"
+  },
+  "jei-translation-expansion-1.0.1-mc1.21.1-neoforge.jar": {
+    "minecraft": "1.21.1",
+    "upstream": "19.76.1.484",
+    "sha256": "bb8cfcfcb9528db3e1bfa52d5625fefbc04534f02e8ddd1ff009c00ecc6bbafd",
+    "locales": 89,
+    "entries": 51630,
+    "identical_to_english": 21587,
+    "official_overlap": 0,
+    "obsolete_keys": 0,
+    "search_classes": 0,
+    "runtime_tested": false,
+    "publication_ready": false
+  }
+}
