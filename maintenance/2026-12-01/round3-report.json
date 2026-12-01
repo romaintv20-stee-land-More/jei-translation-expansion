@@ -1,0 +1,54 @@
+{
+  "jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar": {
+    "jar": "jei-release-qa-round3\\1.19.2\\jei-translation-expansion-1.0.1-beta-mc1.19.2-forge.jar",
+    "minecraft": "1.19.2",
+    "new_translated_entries": 78,
+    "runtime_tested": false,
+    "serbian_missing_or_equal_english": 498,
+    "sha256": "e0ac8432b8cea0d857e0f6bb6710327c8c88747f3c3d0945274635b6dda8af41"
+  },
+  "jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar": {
+    "jar": "jei-release-qa-round3\\1.20.1\\jei-translation-expansion-1.0.1-beta-mc1.20.1-forge.jar",
+    "minecraft": "1.20.1",
+    "new_translated_entries": 78,
+    "runtime_tested": false,
+    "serbian_missing_or_equal_english": 498,
+    "sha256": "cfc8f993635607f790dd79e29d4cb429c43d9482bd3db80b33d991aa7654a39d"
+  },
+  "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar": {
+    "jar": "jei-release-qa-round3\\1.21.1\\jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge-search.jar",
+    "minecraft": "1.21.1",
+    "new_translated_entries": 78,
+    "runtime_tested": false,
+    "serbian_missing_or_equal_english": 470,
+    "sha256": "82c14caf16ec29a82680e86c1444b31bdb073bc9e77b67f75da6f85d95805e30"
+  },
+  "jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar": {
+    "jar": "jei-release-qa-round3\\1.21.1\\jei-translation-expansion-1.0.1-beta-mc1.21.1-neoforge.jar",
+    "minecraft": "1.21.1",
+    "new_translated_entries": 78,
+    "runtime_tested": false,
+    "serbian_missing_or_equal_english": 470,
+    "sha256": "f8694bc4e9918ce88ca1959f92c73a7799fa33250259896463bf401a1b19f7a0"
+  },
+  "jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar": {
+    "jar": "jei-release-qa-round3\\26.1.2\\jei-translation-expansion-1.0.1-beta-mc26.1.2-neoforge.jar",
+    "minecraft": "26.1.2",
+    "new_translated_entries": 80,
+    "runtime_tested": false,
+    "serbian_missing_or_equal_english": 486,
+    "sha256": "a46169ebb31e56ab8ecab90e029a72b938abf9b20da6c7e945389ef901f7ec54"
+  },
+  "jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar": {
+    "jar": "jei-release-qa-round3\\26.3\\jei-translation-expansion-1.0.1-beta-mc26.3-neoforge.jar",
+    "minecraft": "26.3",
+    "new_translated_entries": 80,
+    "runtime_tested": true,
+    "serbian_missing_or_equal_english": 488,
+    "sha256": "386cb44f41627a6c2eebe85e7ac0a3c8e2b9f335820f38610526f3a743585fd5",
+    "client_startup_passed": true,
+    "world_load_passed": true,
+    "serbian_config_tooltip_passed": true,
+    "publication_ready": false
+  }
+}
