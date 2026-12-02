@@ -120,7 +120,10 @@
       "retained": 1164
     },
     "publication_ready": false,
-    "qa_loader": "26.1.0.19-beta"
+    "qa_loader": "26.1.0.19-beta",
+    "qa_profile": "jei-runtime-26.1-stable",
+    "qa_java": 25,
+    "remaining_qa": "Exact runtime launch and functional tests pending"
   },
   {
     "minecraft": "26.1.1",
@@ -167,7 +170,10 @@
       "retained": 1164
     },
     "publication_ready": false,
-    "qa_loader": "26.1.1.15-beta"
+    "qa_loader": "26.1.1.15-beta",
+    "qa_profile": "jei-runtime-26.1.1-stable",
+    "qa_java": 25,
+    "remaining_qa": "Exact runtime launch and functional tests pending"
   },
   {
     "minecraft": "1.21.11",
@@ -212,7 +218,7 @@
         "side": "BOTH"
       }
     ],
-    "runtime_tested": false,
+    "runtime_tested": true,
     "candidate": "jei-intermediate-qa\\1.21.11\\jei-translation-expansion-1.0.1-mc1.21.11-neoforge.jar",
     "sha256": "1f361c46a718428db447c6c089d8f538a23f6d8e2ff46064136ffa1bb6a361a6",
     "locales": 89,
@@ -226,11 +232,19 @@
       "exact_donor": 29105,
       "retained": 463
     },
-    "publication_ready": false,
+    "publication_ready": true,
     "qa_profile": "jei-runtime-12111-stable",
     "dependency_verified": "MezzConfig 0.6.10; SHA512 checked against Modrinth",
     "qa_loader": "21.11.48",
     "qa_java": 21,
-    "remaining_qa": "Client launch and functional tests pending"
+    "remaining_qa": "Linguistic review incomplete; English fallback entries remain",
+    "client_startup_passed": true,
+    "world_creation_passed": true,
+    "recipe_ui_passed": true,
+    "serbian_search_passed": true,
+    "serbian_config_tooltip_passed": true,
+    "release_stage": "release",
+    "curseforge_status": "submitted; uploading",
+    "last_check": "2026-12-02"
   }
 ]
