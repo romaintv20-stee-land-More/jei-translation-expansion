@@ -129,7 +129,7 @@
     "serbian_search_passed": true,
     "serbian_config_tooltip_passed": true,
     "release_stage": "release",
-    "curseforge_status": "submitted; uploading",
+    "curseforge_status": "approved",
     "last_check": "2026-12-02"
   },
   {
@@ -161,8 +161,7 @@
         "side": "BOTH"
       }
     ],
-    "runtime_tested": false,
-    "release_blocker": "Exact beta NeoForge runtime must pass functional QA; newer JEI builds incompatible",
+    "runtime_tested": true,
     "candidate": "jei-intermediate-qa\\26.1.1\\jei-translation-expansion-1.0.1-mc26.1.1-neoforge.jar",
     "sha256": "bea8423bf23b8bf80be3c1dd6fc3aeb18b0b44dd57a230cabed9e1a0f03e9522",
     "locales": 89,
@@ -176,11 +175,19 @@
       "exact_donor": 6056,
       "retained": 1164
     },
-    "publication_ready": false,
+    "publication_ready": true,
     "qa_loader": "26.1.1.15-beta",
     "qa_profile": "jei-runtime-26.1.1-stable",
     "qa_java": 25,
-    "remaining_qa": "Exact runtime launch and functional tests pending"
+    "remaining_qa": "Linguistic review incomplete; English fallback entries remain; tested on beta NeoForge",
+    "client_startup_passed": true,
+    "world_creation_passed": true,
+    "recipe_ui_passed": true,
+    "serbian_search_passed": true,
+    "serbian_config_tooltip_passed": true,
+    "release_stage": "release",
+    "curseforge_status": "submitted; upload success",
+    "last_check": "2026-12-02"
   },
   {
     "minecraft": "1.21.11",
