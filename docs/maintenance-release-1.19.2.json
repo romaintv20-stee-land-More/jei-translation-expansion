@@ -40,8 +40,8 @@
       "side": "BOTH"
     }
   ],
-  "runtime_tested": false,
-  "publication_ready": false,
+  "runtime_tested": true,
+  "publication_ready": true,
   "runtime_literal_entries_checked": 51019,
   "runtime_literal_mismatches": 0,
   "runtime_literal_mismatch_examples": [],
@@ -54,5 +54,15 @@
     }
   },
   "pack_metadata_source": "official Forge MDK",
-  "known_issue_corrected": "Missing pack.mcmeta; retest required"
+  "known_issue_corrected": "Missing pack.mcmeta; retest required",
+  "client_startup_passed": true,
+  "resource_pack_warning_resolved": true,
+  "world_creation_passed": true,
+  "recipe_ui_passed": true,
+  "serbian_search_passed": true,
+  "release_stage": "release",
+  "tested_loader": "Forge 43.5.0",
+  "tested_java": 17,
+  "curseforge_status": "submitted; uploading",
+  "last_check": "2026-12-02"
 }
