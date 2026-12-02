@@ -130,7 +130,8 @@
     "serbian_config_tooltip_passed": true,
     "release_stage": "release",
     "curseforge_status": "approved",
-    "last_check": "2026-12-02"
+    "last_check": "2026-12-02",
+    "observed_downloads": 3
   },
   {
     "minecraft": "26.1.1",
@@ -186,7 +187,7 @@
     "serbian_search_passed": true,
     "serbian_config_tooltip_passed": true,
     "release_stage": "release",
-    "curseforge_status": "submitted; upload success",
+    "curseforge_status": "submitted; uploading",
     "last_check": "2026-12-02"
   },
   {
