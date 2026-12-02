@@ -42,7 +42,7 @@
         "side": "BOTH"
       }
     ],
-    "runtime_tested": false,
+    "runtime_tested": true,
     "candidate": "jei-intermediate-qa\\26.2\\jei-translation-expansion-1.0.1-mc26.2-neoforge.jar",
     "sha256": "741dab410407706d29af932f1690157d893d1b08063de8c37facad77d7eca336",
     "locales": 89,
@@ -56,7 +56,7 @@
       "exact_donor": 29105,
       "retained": 463
     },
-    "publication_ready": false,
+    "publication_ready": true,
     "qa_profile": "jei-runtime-26.2-stable",
     "dependency_verified": "MezzConfig 0.6.10; SHA512 checked against Modrinth",
     "qa_loader": "26.2.0.95",
@@ -64,7 +64,15 @@
     "client_mod_discovery_passed": true,
     "client_resource_loading_observed": true,
     "build_failure_resolved": "HolderSet access mismatch resolved by using ModDev 2.0.148 rather than 2.0.146",
-    "remaining_qa": "Confirm main menu, world creation, recipe UI and translated search; screenshot connection intermittent"
+    "remaining_qa": "Linguistic review incomplete; English fallback entries remain",
+    "client_startup_passed": true,
+    "world_creation_passed": true,
+    "recipe_ui_passed": true,
+    "serbian_search_passed": true,
+    "serbian_config_tooltip_passed": true,
+    "release_stage": "release",
+    "curseforge_status": "submitted; uploading",
+    "last_check": "2026-12-02"
   },
   {
     "minecraft": "26.1",
