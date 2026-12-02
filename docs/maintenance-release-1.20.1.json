@@ -2,7 +2,7 @@
   "minecraft": "1.20.1",
   "upstream": "15.75.0.244",
   "candidate": "jei-translation-expansion-1.0.1-mc1.20.1-forge.jar",
-  "sha256": "b9b6d37b7c80e74fe7208ea7c787518de55b81452d1d23d0b3efcd6c997c3372",
+  "sha256": "ef32a5fec5e59bdff81b2462a46f260cf7fd82e9278a38b7055dce24d33286dd",
   "locales": 89,
   "entries": 53639,
   "identical_to_english": 22553,
@@ -41,5 +41,18 @@
     }
   ],
   "runtime_tested": false,
-  "publication_ready": false
+  "publication_ready": false,
+  "runtime_literal_entries_checked": 53639,
+  "runtime_literal_mismatches": 0,
+  "runtime_literal_mismatch_examples": [],
+  "pack_metadata": {
+    "pack": {
+      "description": {
+        "text": "JEI Translation Expansion resources"
+      },
+      "pack_format": 15
+    }
+  },
+  "pack_metadata_source": "official Forge MDK",
+  "known_issue_corrected": "Missing pack.mcmeta; retest required"
 }
