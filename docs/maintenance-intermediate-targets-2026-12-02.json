@@ -71,100 +71,103 @@
     "serbian_search_passed": true,
     "serbian_config_tooltip_passed": true,
     "release_stage": "release",
-    "curseforge_status": "submitted; uploading",
-    "last_check": "2026-12-02"
+    "curseforge_status": "approved",
+    "last_check": "2026-12-02",
+    "observed_downloads": 0
   },
   {
     "minecraft": "26.1",
-    "upstream_version": "29.47.0.110",
-    "upstream_modrinth_version_id": "7qmEzno8",
+    "upstream_version": "29.2.0.21",
+    "upstream_modrinth_version_id": "6Yzl0m7D",
     "published_at": "2026-10-15T16:20:32.740109Z",
-    "upstream_filename": "jei-26.1.2-neoforge-29.47.0.110.jar",
-    "sha512": "487461d71820e3b31086d8b334b38b6ad6895c49d85e554b4083b60e0c2b185ed09a345b9aa9a96c0dd240be8cb6d890e08724a954ac9e6a69875a928ecbe27c",
-    "old_english_count": 309,
-    "new_english_count": 622,
-    "official_locale_count": 31,
-    "added": 362,
-    "removed": 49,
-    "changed": 93,
+    "upstream_filename": "jei-26.1-neoforge-29.2.0.21.jar",
+    "sha512": "8d78e5f61a93936a63ddecc8d1296db40139740dd684c2863b82c7dd79b6ded82f52e5ac8761b71d6c0327aaa57193b2f64e259a28b4c2ed128ad823002e0730",
+    "old_english_count": 310,
+    "new_english_count": 309,
+    "official_locale_count": 30,
+    "added": 0,
+    "removed": 1,
+    "changed": 0,
     "dependencies": [
-      {
-        "modId": "mezz_config",
-        "type": "required",
-        "versionRange": "[0.6.3,1.0.0)",
-        "ordering": "AFTER",
-        "side": "BOTH"
-      },
-      {
-        "modId": "mezz_config_gui",
-        "type": "optional",
-        "versionRange": "[0.5.10,)",
-        "ordering": "AFTER",
-        "side": "CLIENT"
-      },
       {
         "modId": "neoforge",
         "type": "required",
-        "versionRange": "[26.1.2.99,)",
+        "versionRange": "[26.1.0.8-beta,)",
         "ordering": "NONE",
         "side": "BOTH"
       },
       {
         "modId": "minecraft",
         "type": "required",
-        "versionRange": "[26.1, 26.1.2]",
+        "versionRange": "[26.1, 26.1]",
         "ordering": "NONE",
         "side": "BOTH"
       }
     ],
     "runtime_tested": false,
-    "release_blocker": "Upstream artifact targets NeoForge 26.1.2.99 or newer; exact older runtime must be established."
+    "release_blocker": "Exact beta NeoForge runtime must pass functional QA; newer JEI builds incompatible",
+    "candidate": "jei-intermediate-qa\\26.1\\jei-translation-expansion-1.0.1-mc26.1-neoforge.jar",
+    "sha256": "1abd3faa15bf00d5afee0116466e3fa3e7b540a8a96b1019689b0e09c93c04b9",
+    "locales": 89,
+    "entries": 23657,
+    "identical_to_english": 16437,
+    "official_overlap": 0,
+    "obsolete_keys": 0,
+    "placeholder_mismatches": 0,
+    "stats": {
+      "english_fallback": 16437,
+      "exact_donor": 6056,
+      "retained": 1164
+    },
+    "publication_ready": false,
+    "qa_loader": "26.1.0.19-beta"
   },
   {
     "minecraft": "26.1.1",
-    "upstream_version": "29.47.0.110",
-    "upstream_modrinth_version_id": "7qmEzno8",
+    "upstream_version": "29.4.0.23",
+    "upstream_modrinth_version_id": "9e3JK24I",
     "published_at": "2026-10-15T16:20:32.740109Z",
-    "upstream_filename": "jei-26.1.2-neoforge-29.47.0.110.jar",
-    "sha512": "487461d71820e3b31086d8b334b38b6ad6895c49d85e554b4083b60e0c2b185ed09a345b9aa9a96c0dd240be8cb6d890e08724a954ac9e6a69875a928ecbe27c",
-    "old_english_count": 309,
-    "new_english_count": 622,
-    "official_locale_count": 31,
-    "added": 362,
-    "removed": 49,
-    "changed": 93,
+    "upstream_filename": "jei-26.1.1-neoforge-29.4.0.23.jar",
+    "sha512": "bee87d5ea33e7e3900bb0324828d723beb7ccfbca9bee086faa2400eec421a08a3cd5187c37eaf6d9303e7f60924adacf3bcddccb4cf1988c24adc073439f942",
+    "old_english_count": 310,
+    "new_english_count": 309,
+    "official_locale_count": 30,
+    "added": 0,
+    "removed": 1,
+    "changed": 0,
     "dependencies": [
-      {
-        "modId": "mezz_config",
-        "type": "required",
-        "versionRange": "[0.6.3,1.0.0)",
-        "ordering": "AFTER",
-        "side": "BOTH"
-      },
-      {
-        "modId": "mezz_config_gui",
-        "type": "optional",
-        "versionRange": "[0.5.10,)",
-        "ordering": "AFTER",
-        "side": "CLIENT"
-      },
       {
         "modId": "neoforge",
         "type": "required",
-        "versionRange": "[26.1.2.99,)",
+        "versionRange": "[26.1.0.8-beta,)",
         "ordering": "NONE",
         "side": "BOTH"
       },
       {
         "modId": "minecraft",
         "type": "required",
-        "versionRange": "[26.1, 26.1.2]",
+        "versionRange": "[26.1, 26.1.1]",
         "ordering": "NONE",
         "side": "BOTH"
       }
     ],
     "runtime_tested": false,
-    "release_blocker": "Upstream artifact targets NeoForge 26.1.2.99 or newer; exact older runtime must be established."
+    "release_blocker": "Exact beta NeoForge runtime must pass functional QA; newer JEI builds incompatible",
+    "candidate": "jei-intermediate-qa\\26.1.1\\jei-translation-expansion-1.0.1-mc26.1.1-neoforge.jar",
+    "sha256": "bea8423bf23b8bf80be3c1dd6fc3aeb18b0b44dd57a230cabed9e1a0f03e9522",
+    "locales": 89,
+    "entries": 23657,
+    "identical_to_english": 16437,
+    "official_overlap": 0,
+    "obsolete_keys": 0,
+    "placeholder_mismatches": 0,
+    "stats": {
+      "english_fallback": 16437,
+      "exact_donor": 6056,
+      "retained": 1164
+    },
+    "publication_ready": false,
+    "qa_loader": "26.1.1.15-beta"
   },
   {
     "minecraft": "1.21.11",
