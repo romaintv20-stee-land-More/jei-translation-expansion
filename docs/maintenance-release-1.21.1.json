@@ -20,8 +20,9 @@
     "release_stage": "release",
     "tested_loader": "NeoForge 21.1.248",
     "tested_java": 21,
-    "curseforge_status": "submitted; uploading",
-    "last_check": "2026-12-02"
+    "curseforge_status": "approved",
+    "last_check": "2026-12-02",
+    "observed_downloads": 1
   },
   "jei-translation-expansion-1.0.1-mc1.21.1-neoforge.jar": {
     "minecraft": "1.21.1",
