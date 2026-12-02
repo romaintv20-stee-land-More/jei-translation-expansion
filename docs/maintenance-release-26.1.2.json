@@ -19,6 +19,7 @@
   "tested_loader": "NeoForge 26.1.2.130",
   "tested_java": 25,
   "tested_mezzconfig": "0.6.10",
-  "curseforge_status": "upload failed; absent from listing",
-  "last_check": "2026-12-02"
+  "curseforge_status": "approved",
+  "last_check": "2026-12-02",
+  "observed_downloads": 8
 }
