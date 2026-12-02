@@ -56,7 +56,15 @@
       "exact_donor": 29105,
       "retained": 463
     },
-    "publication_ready": false
+    "publication_ready": false,
+    "qa_profile": "jei-runtime-26.2-stable",
+    "dependency_verified": "MezzConfig 0.6.10; SHA512 checked against Modrinth",
+    "qa_loader": "26.2.0.95",
+    "qa_java": 25,
+    "client_mod_discovery_passed": true,
+    "client_resource_loading_observed": true,
+    "build_failure_resolved": "HolderSet access mismatch resolved by using ModDev 2.0.148 rather than 2.0.146",
+    "remaining_qa": "Confirm main menu, world creation, recipe UI and translated search; screenshot connection intermittent"
   },
   {
     "minecraft": "26.1",
@@ -207,6 +215,11 @@
       "exact_donor": 29105,
       "retained": 463
     },
-    "publication_ready": false
+    "publication_ready": false,
+    "qa_profile": "jei-runtime-12111-stable",
+    "dependency_verified": "MezzConfig 0.6.10; SHA512 checked against Modrinth",
+    "qa_loader": "21.11.48",
+    "qa_java": 21,
+    "remaining_qa": "Client launch and functional tests pending"
   }
 ]
