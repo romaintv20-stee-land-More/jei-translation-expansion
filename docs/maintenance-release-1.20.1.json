@@ -1,0 +1,45 @@
+{
+  "minecraft": "1.20.1",
+  "upstream": "15.75.0.244",
+  "candidate": "jei-translation-expansion-1.0.1-mc1.20.1-forge.jar",
+  "sha256": "b9b6d37b7c80e74fe7208ea7c787518de55b81452d1d23d0b3efcd6c997c3372",
+  "locales": 89,
+  "entries": 53639,
+  "identical_to_english": 22553,
+  "official_overlap": 0,
+  "obsolete_keys": 0,
+  "java_class_major": 61,
+  "forge_loader_minimum": "47",
+  "upstream_dependencies": [
+    {
+      "modId": "mezz_config",
+      "mandatory": true,
+      "versionRange": "[0.6.10,1.0.0)",
+      "ordering": "AFTER",
+      "side": "BOTH"
+    },
+    {
+      "modId": "mezz_config_gui",
+      "mandatory": false,
+      "versionRange": "[0.7.2,0.8)",
+      "ordering": "AFTER",
+      "side": "CLIENT"
+    },
+    {
+      "modId": "forge",
+      "mandatory": true,
+      "versionRange": "[47.0,)",
+      "ordering": "NONE",
+      "side": "BOTH"
+    },
+    {
+      "modId": "minecraft",
+      "mandatory": true,
+      "versionRange": "[1.20.1, 1.20.2)",
+      "ordering": "NONE",
+      "side": "BOTH"
+    }
+  ],
+  "runtime_tested": false,
+  "publication_ready": false
+}
